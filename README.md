@@ -8,7 +8,7 @@
 
 ---
 
-**Aramco Certified** · Planning Engineer Jr — Expertise
+**Petroluem Engineer** · Planning Engineer Jr — Expertise
 
 ---
 
