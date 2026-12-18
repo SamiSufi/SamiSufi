@@ -8,7 +8,7 @@
 
 ---
 
-**Petroluem Engineer** · Planning Engineer Jr — Expertise
+**Petroleum Engineer** · Planning Engineer Jr — Expertise
 
 ---
 
@@ -106,15 +106,11 @@
 
 ---
 
-### Recognition & Credentials
+### Recognition
 
-<div align="center">
+**SASREF Certificate of Appreciation (2025)**
 
-<b>Aramco Certified</b><br/>
-Professional certification · Oil &amp; Gas<br/><br/>
-<img width="340" src="https://raw.githubusercontent.com/SamiSufi/SamiSufi/main/Aramco%20Certificate.png" />
-
-</div>
+Recognized for supporting the safe completion of the 2025 Major Turnaround.
 
 ---
 
